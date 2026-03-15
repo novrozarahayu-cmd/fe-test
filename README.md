@@ -242,10 +242,29 @@ npm run dev
 
 ---
 
+## Alur Pengumpulan
+
+1. Clone repository ini
+2. Buat branch baru dengan format: `nama-kamu/fe-technical-test`
+```bash
+   git checkout -b john-doe/fe-technical-test
+```
+3. Kerjakan semua task di branch tersebut
+4. Setelah selesai, push branch kamu:
+```bash
+   git push origin john-doe/fe-technical-test
+```
+5. Buat **Pull Request** ke branch `main` dengan format:
+   - **Title:** `[Nama Kamu] - Frontend Technical Test`
+   - **Description:** Jelaskan singkat apa saja yang sudah dikerjakan, fitur opsional yang diimplementasi, dan kendala yang ditemui (jika ada)
+6. Jangan merge PR sendiri, tunggu review dari tim
+
+> ⚠️ **Penting:** Pengumpulan yang tidak melalui Pull Request tidak akan dinilai.
+
 ## Deadline & Pengumpulan
 
 - Kerjakan pada repository GitHub yang sudah diberikan
-- Push semua perubahan ke branch `main`
+- Push semua perubahan dengan memmbuat Pull Request`
 - Pastikan aplikasi dapat dijalankan secara lokal tanpa error
 - Sertakan file `README.md` di repo dengan instruksi cara menjalankan proyek
 
